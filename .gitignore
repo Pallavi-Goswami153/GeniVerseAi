@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+venv/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+pip-log.txt
+pip-delete-this-directory.txt
+.venv
+env.bak/
+venv.bak/
+
+# Node.js / Vite build output
+frontend/node_modules/
+frontend/dist/
+frontend/dist-ssr/
+frontend/.eslintcache
+frontend/npm-debug.log*
+frontend/yarn-debug.log*
+frontend/yarn-error.log*
+
+# Environment Variables
+.env
+
+# IDE / OS Files
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
